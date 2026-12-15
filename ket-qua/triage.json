@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "05-size-L1480-37",
+    "root_cause": "MDL",
+    "evidence": "Nhãn ổn định 10,80 × 2,93 × 3,22 m (gần trung vị track 10,80 × 2,93 × 3,22 m, 2 frame) còn v2 là 6,72 × 2,97 × 3,27 m → v2 ước lượng sai kích thước. Giả thuyết còn lại: LBL nếu cả track nhãn sai cỡ so với đám điểm (so với cỡ trung vị của class)"
+  },
+  {
+    "ep": "04-id-P20072-16",
+    "root_cause": "MDL",
+    "evidence": "Hai track nhãn L1190 và L1226 cùng tồn tại 12 frame (hai vật khác nhau), pred ID 20072 của v2 chuyển từ vật này sang vật kia ở frame 16 → tracker v2 nhầm vật. Giả thuyết còn lại: PRC nếu sát khoảng đứt và nhiều track cùng lỗi."
+  },
+  {
+    "ep": "04-id-L1358-39",
+    "root_cause": "LBL",
+    "evidence": "Hộp nhãn nhảy 13,11 m giữa hai frame liền kề (tốc độ track 12,0 m/s) ngay quanh lần đổi ID ở frame 39 → một track ID nhãn đang gộp hai vật. Giả thuyết còn lại: MDL nếu hai vị trí là cùng một vật."
+  },
+  {
+    "ep": "05-yaw-L1426-32",
+    "root_cause": "LBL",
+    "evidence": "Hướng nhãn lật 1 lần (bước nhảy 179,8°) quanh frame 32–34 trong khi track v2 giữ hướng ổn định → nhãn lật hướng. Giả thuyết còn lại: MDL nếu hướng v2 mới là hướng sai so với chiều di chuyển."
+  },
+  {
+    "ep": "04-id-L1238-26",
+    "root_cause": "LBL",
+    "evidence": "Hộp nhãn nhảy 10,13 m giữa hai frame liền kề (tốc độ track 7,9 m/s) ngay quanh lần đổi ID ở frame 26 → một track ID nhãn đang gộp hai vật. Giả thuyết còn lại: MDL nếu hai vị trí là cùng một vật."
+  },
+  {
+    "ep": "03-id-L1262-46",
+    "root_cause": "MDL",
+    "evidence": "Nhãn liền mạch (bước dịch lớn nhất 0,19 m), 0 điểm LiDAR, cách 9,3 m; v2 đổi ID 0 lần trong ±3 frame quanh frame 46, v1 đổi 0 lần → tracker v2 đổi ID; có 6 frame mất khớp trước khi đổi ID. Giả thuyết còn lại: SNS nếu số điểm tụt mạnh đúng lúc mất khớp."
+  },
+  {
+    "ep": "02-id-L1212-22",
+    "root_cause": "MDL",
+    "evidence": "Nhãn liền mạch (bước dịch lớn nhất 0,08 m), 22 điểm LiDAR, cách 37,5 m; v2 đổi ID 1 lần trong ±3 frame quanh frame 22, v1 đổi 0 lần → tracker v2 đổi ID; có 1 frame mất khớp trước khi đổi ID. Giả thuyết còn lại: LBL nếu track nhãn thật ra gồm hai vật."
+  },
+  {
+    "ep": "03-id-L1262-51",
+    "root_cause": "MDL",
+    "evidence": "Nhãn liền mạch (bước dịch lớn nhất 0,16 m), 987 điểm LiDAR, cách 9,5 m; v2 đổi ID 0 lần trong ±3 frame quanh frame 51, v1 đổi 0 lần → tracker v2 đổi ID; có 3 frame mất khớp trước khi đổi ID. Giả thuyết còn lại: LBL nếu track nhãn thật ra gồm hai vật."
+  },
+  {
+    "ep": "05-id-L1186-16",
+    "root_cause": "LBL",
+    "evidence": "Hộp nhãn nhảy 12,46 m giữa hai frame liền kề (tốc độ track 11,2 m/s) ngay quanh lần đổi ID ở frame 16 → một track ID nhãn đang gộp hai vật. Giả thuyết còn lại: MDL nếu hai vị trí là cùng một vật."
+  },
+  {
+    "ep": "04-id-P20108-16",
+    "root_cause": "MDL",
+    "evidence": "Hai track nhãn L1190 và L1226 cùng tồn tại 12 frame (hai vật khác nhau), pred ID 20108 của v2 chuyển từ vật này sang vật kia ở frame 16 → tracker v2 nhầm vật. Giả thuyết còn lại: PRC nếu sát khoảng đứt và nhiều track cùng lỗi."
+  },
+  {
+    "ep": "01-id-P20318-58",
+    "root_cause": "LBL",
+    "evidence": "Frame 58, 1 frame: hai hộp nhãn 1404 (cls 2) và 1434 (cls 1) cách tâm 0,07 m, BEV IoU giữa hai nhãn 0,93; track 1434 nhảy 4,32 m ở frame 56 và điểm LiDAR 7 -> 158; hộp có 157 điểm, cách 34,2 m, IoU dự đoán 0,939. v1 cũng sinh episode id y hệt tại frame 56-58 nên không phải v2 đổi ID."
+  },
+  {
+    "ep": "05-cls-L1490-39",
+    "root_cause": "LBL",
+    "evidence": "Frame 58: hai hộp nhãn 1404 (cls 2) và 1434 (cls 1) cách tâm 0,07 m, BEV IoU 0,93; track 1434 nhảy 4,32 m ở frame 56 và điểm LiDAR 7 → 158; v1 cũng sinh episode id y hệt tại frame 56–58 → nhãn trùng track chứ không phải v2 đổi ID."
+  },
+  {
+    "ep": "05-size-L1187-7",
+    "root_cause": "LBL",
+    "evidence": "1 frame: chỉ 26 điểm trong hộp, cách 68,3 m, IoU 0,627; nhãn nhảy size 9,49 m so với frame trước, yaw 1,3 độ; v1 không lỗi cùng chỗ. Lệch size 9,49 m là lệch trên nhãn nên nghiêng LBL. Giả thuyết còn lại: SNS vì vật ở 68 m chỉ có 26 điểm; đo thêm: số điểm từng frame của track này và size nhãn của các frame lân cận có liên tục không."
+  },
+  {
+    "ep": "05-id-P20081-16",
+    "root_cause": "MDL",
+    "evidence": "1 frame: track dự đoán P20081, 122 điểm trong hộp, cách 32,6 m, IoU 0,788, ID liên quan 1142 và 1186; v1 không lỗi cùng chỗ nên chỉ v2 đổi ID trên cùng vật. Đủ điểm và gần nên loại SNS; nhãn không nhảy size/yaw bất thường nên loại LBL."
+  },
+  {
+    "ep": "02-yaw-L1251-24",
+    "root_cause": "MDL",
+    "evidence": "2 frame (24-25): 172 điểm trung vị (min 109), cách 11,0 m, IoU 0,799, nhãn chỉ nhảy yaw 5,0 độ và size 0,16 m giữa 2 frame, class nhãn 5 khớp dự đoán 5; v1 không lỗi cùng chỗ. Nhãn ổn định mà yaw lệch nên nghiêng MDL; đủ điểm nên loại SNS."
+  },
+  {
+    "ep": "01-yaw-L1416-50",
+    "root_cause": "MDL",
+    "evidence": "4 frame (50-53): 35,5 điểm trung vị (min 31), cách 30,0 m, IoU 0,67, nhãn nhảy size 1,23 m và yaw 6,9 độ, class nhãn 4 khớp dự đoán 4; v1 không lỗi cùng chỗ. Giả thuyết còn lại: SNS vì chỉ 31-36 điểm; đo thêm: số điểm theo từng frame trên đồ thị, nếu mất đột ngột thì chuyển SNS, nếu ổn định thì giữ MDL."
+  },
+  {
+    "ep": "01-id-L1114-18",
+    "root_cause": "MDL",
+    "evidence": "1 frame: 58 điểm, cách 47,6 m, IoU 0,834, ID liên quan 20009 và 20115, nhãn nhảy size 0,79 m và yaw 3,0 độ; v1 không lỗi cùng chỗ nên v2 đổi ID dù đủ điểm. Khoảng cách 47,6 m là điểm yếu của kết luận nên vẫn cần ghi rõ."
+  },
+  {
+    "ep": "02-id-L1118-3",
+    "root_cause": "MDL",
+    "evidence": "1 frame: 33 điểm, cách 29,7 m, IoU 0,94 rất cao, ID liên quan 20018 và 20026; v1 không lỗi cùng chỗ. IoU 0,94 chứng tỏ hộp khớp tốt, chỉ ID bị đổi nên nghiêng MDL (tracker)."
+  },
+  {
+    "ep": "02-size-L1133-3",
+    "root_cause": "LBL",
+    "evidence": "10 frame (3-12): 460,5 điểm trung vị (min 80), cách 39,6 m, IoU 0,586, nhãn nhảy size 3,61 m, 49 episode liên quan trong khung; v1 không lỗi cùng chỗ. Rất nhiều điểm mà IoU chỉ 0,586 cùng nhãn nhảy size 3,61 m kéo dài 10 frame nên nghiêng LBL (nhãn không nhất quán)."
+  },
+  {
+    "ep": "05-size-L1115-1",
+    "root_cause": "LBL",
+    "evidence": "2 frame (1-2): 52,5 điểm trung vị (min 49), cách 48,4 m, IoU 0,578, nhãn nhảy size 16,14 m; episode nằm sát khoảng đứt dữ liệu. Giả thuyết còn lại: PRC vì gần khoảng đứt; đo thêm: đếm số track lỗi trong 2 frame quanh khoảng đứt so với các frame khác của sequence_05, và size nhãn frame 3-4 có trở lại bình thường không."
+  },
+  {
+    "ep": "05-id-L1427-33",
+    "root_cause": "LBL",
+    "evidence": "Tại frame 33, track nhãn 1427 nhảy ngang 4,1 m (x −4,37 → −8,46), cùng lúc track nhãn 1423 nhảy ngược lại 3,8 m (x −8,30 → −4,50): hai nhãn hoán đổi ID. Số điểm 1427 đổi 64 → 13, 1423 đổi 15 → 38. Dự đoán 20300 đi liền mạch (x −4,53 → −4,76) nên không phải MDL; không sát khoảng đứt (gần nhất ở frame 36) nên không phải PRC."
+  },
+  {
+    "ep": "05-yaw-L1424-31",
+    "root_cause": "LBL",
+    "evidence": "Hướng nhãn lật 179,6° giữa frame 30 và 31 (yaw 4,67 → 1,53) rồi giữ ngược suốt 5 frame 31–35, trong khi xe chỉ chạy khoảng 1 m/s nên không thể quay đầu trong 1 frame. Hộp có trung vị 298 điểm, nhỏ nhất 62 nên không phải SNS. Ở bước chạy rõ nhất (frame 32, 2,9 m/s) hướng di chuyển ngược hướng nhãn 177°."
+  },
+  {
+    "ep": "01-id-P20223-40",
+    "root_cause": "LBL",
+    "evidence": "Một vật có 2 track nhãn chồng nhau: 1339 (class 2) và 1350 (class 1) cùng có hộp ở 5 frame 39–43, tâm cách nhau không quá 0,2 m, số điểm gần như bằng nhau (56/56, 80/80, 108/108). ID nhãn khớp đổi qua lại do nhãn trùng, còn dự đoán giữ 1 ID 20223. Đủ điểm (trung vị 72) nên không phải SNS."
+  },
+  {
+    "ep": "05-id-P20300-33",
+    "root_cause": "LBL",
+    "evidence": "Cùng sự kiện với 05-id-L1427-33: dự đoán 20300 đi liền mạch (x −4,53 → −4,76, 32 điểm ở frame 33) nhưng nhãn khớp đổi 1427 → 1423 vì hai nhãn hoán đổi ID, mỗi nhãn nhảy ngang khoảng 4 m trong 1 frame. Dự đoán không nhảy giữa hai vật nên không phải MDL."
+  },
+  {
+    "ep": "04-miss-L1240-21",
+    "root_cause": "SNS",
+    "evidence": "Xe đỗ (0,13 m/s) có 1761 điểm ở frame 20, về 0 điểm cả 4 frame 21–24 rồi có lại 44 điểm ở frame 25; vị trí nhãn vẫn liền mạch. Ở frame 21 có 17/37 nhãn dưới 45 m cùng 0 điểm, dồn ở cung phía sau xe; cung 30–90° không có điểm nào, đến frame 25 còn 0/22 nhãn 0 điểm. Mất điểm theo vùng nên không phải MDL; khoảng đứt gần nhất ở frame 7 nên không phải PRC."
+  },
+  {
+    "ep": "04-fp-P20286-43",
+    "root_cause": "MDL",
+    "evidence": "Dự đoán class 5 có 0 điểm trong hộp ở cả 4 frame và 0 điểm trong bán kính 3 m, cách 32 m, score thấp 0,39–0,51, kích thước giữ y nguyên 0,58×0,79×1,70. Không có nhãn nào trong 24 m và v1 cũng không có hộp gần đó. Không có chứng cứ có vật thật nên không phải LBL (thiếu nhãn)."
+  },
+  {
+    "ep": "03-fp-P20187-25",
+    "root_cause": "PRC",
+    "evidence": "Nhãn của xe này vẫn có (track 1297) nhưng lệch 1 frame: nhãn frame 25 ở y −47,61, dự đoán frame 26 ở y −47,34. Cả sequence cùng lệch: ở frame 25–30, 43/43 hộp nhãn khớp vị trí dự đoán của frame kế tiếp, chỉ 1/43 khớp cùng frame; đến frame 31 trở lại 11/11 khớp cùng frame. Hộp dự đoán có 20–4763 điểm nên là vật thật, không phải MDL; nhiều track cùng lệch nên không phải LBL riêng track."
+  },
+  {
+    "ep": "01-miss-L1412-49",
+    "root_cause": "SNS",
+    "evidence": "Chỉ 5–7 điểm trong hộp ở cả 3 frame, cách 27,4 m, vật đứng yên (0,13 m/s). Trên cùng hướng nhìn có 83–103 điểm ở gần hơn, bắt đầu từ 8 m, nên vật bị che. Cỡ nhãn ổn định (nhảy l×w 0,09 m²) và v1 cũng không có hộp trong 4,5 m nên không nghiêng về LBL hay lỗi riêng v2. Còn giả thuyết MDL: kiểm recall v2 với các hộp 5–7 điểm không bị che."
+  },
+  {
+    "ep": "03-miss-L1169-17",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ có số điểm tăng 9 → 49 → 90 → 180 ở frame 17–20 khi lại gần 33,6 → 13,5 m mà v2 vẫn bỏ sót, nên không phải SNS. v1 có hộp cách tâm nhãn không quá 0,15 m ở 3/4 frame (17, 18, 20), score 0,53–0,92. Khoảng đứt ở frame 21 nhưng lỗi bắt đầu trước đó 4 frame và chỉ 3–12 trên 29–51 nhãn cùng lỗi nên không nghiêng về PRC. Nhảy hướng nhãn 67° là điểm yếu của nhãn nhưng không giải thích được miss."
+  },
+  {
+    "ep": "01-miss-L1449-56",
+    "root_cause": "SNS",
+    "evidence": "Mã tạm. Điểm trong hộp là 0, 2, 0, 0 ở frame 56–59, cách 13,9 m. Ngay tại chỗ này trước đó có người với 22–50 điểm mỗi frame (track 1369, frame 44–54), và người đứng cạnh 0,6 m (track 1448) cũng tụt 75 → 2 → 0 điểm ở frame 57–59, nên nghiêng về bị che. Giả thuyết còn lại là LBL (nhãn thừa) vì 1448 vẫn có 71 điểm ở frame 56 khi hộp này có 0. Phép đo phân biệt: xem ảnh camera frame 56 hoặc tìm vật che trên tia nhìn."
+  },
+  {
+    "ep": "01-miss-L1291-26",
+    "root_cause": "LBL",
+    "evidence": "Tạm gán LBL. Track tồn tại 5 frame (26–30), hộp chỉ có 0–1 điểm, trung vị 0, và tâm gần như đứng yên sau bù ego (0,001 m/s). Sequence không có khoảng đứt. Để phân biệt nhãn dư với vật tĩnh bị che (SNS), kiểm tra cụm điểm cùng vị trí ở các frame 25 và 31."
+  },
+  {
+    "ep": "02-miss-L1299-32",
+    "root_cause": "MDL",
+    "evidence": "Tạm gán MDL. Frame 35–36 vẫn có lần lượt 34 và 45 điểm LiDAR. Tâm dự đoán v1 gần nhất cách tâm nhãn khoảng 0,0 m và 0,1 m, còn v2 lần lượt cách 8,7 m và 0,8 m. Frame 32 chỉ có 7 điểm ở xa nên SNS còn hợp lý ở frame đó. Kiểm thêm IoU và kích thước hai hộp ở frame 36."
+  },
+  {
+    "ep": "03-miss-L1250-21",
+    "root_cause": "PRC",
+    "evidence": "Lỗi bắt đầu ngay frame 21, có khoảng đứt ngay trước frame này và 91 episode khác trùng khoảng. Hộp còn 92 điểm ở frame 21 nhưng giảm về 0 ở cả 3 frame 22–24. Kiểm lại đồng bộ frame/ego và so tỉ lệ lỗi ở đoạn liền mạch để phân biệt với SNS."
+  },
+  {
+    "ep": "05-miss-L1488-39",
+    "root_cause": "SNS",
+    "evidence": "Hộp có 0 điểm trong cả 7 frame 39–45, ở khoảng cách trung vị 37,98 m, và cả hai bản đều không có tâm dự đoán trong phạm vi 16 m của nhãn ở các frame đó. Đến frame 46, cả hai có dự đoán cách tâm nhãn khoảng 0,2 m. Mẫu mất quan sát rồi xuất hiện lại nghiêng về SNS."
+  },
+  {
+    "ep": "05-miss-L1545-45",
+    "root_cause": "SNS",
+    "evidence": "Ở frame 44 hộp còn 7 điểm và có dự đoán cách tâm khoảng 0,1 m. Sau đó hộp mất điểm hoàn toàn ở cả 4 frame 45–48, khoảng cách trung vị 53,22 m, và cả hai bản mất dự đoán gần nhãn. Không có khoảng đứt kề episode."
+  },
+  {
+    "ep": "04-miss-L1181-14",
+    "root_cause": "SNS",
+    "evidence": "Số điểm giảm từ 958 ở frame 12 xuống 159 ở frame 13 rồi còn 0 từ frame 14–20. Cả hai bản mất dự đoán gần nhãn ở 6 frame lỗi; frame 15 vẫn có dự đoán cách tâm khoảng 0,3 m. Xu hướng thưa dần trước đoạn bỏ sót ủng hộ SNS."
+  },
+  {
+    "ep": "04-fp-P20161-21",
+    "root_cause": "LBL",
+    "evidence": "Tạm gán LBL vì nghi thiếu nhãn. Hộp dự đoán bám 5 frame, có trung vị 90 điểm và score trung bình 0,851. Cả v1 và v2 đặt tâm gần như trùng nhau ở cả 5 frame, trong khi tâm nhãn gần nhất cách 4,9–6,5 m. Kiểm cụm điểm trong BEV để loại khả năng hai bản cùng dự đoán lên nền hoặc vật khác."
+  },
+  {
+    "ep": "04-miss-L1235-17",
+    "root_cause": "SNS",
+    "evidence": "Hộp có 247 và 330 điểm ở frame 15–16, rồi mất toàn bộ điểm cả 3 frame 17–19 khi vật ở khoảng cách trung vị 46,70 m. Cả hai bản đều có dự đoán sát tâm ở frame 16 và mất dự đoán gần nhãn từ frame 17. Kiểm hướng che khuất nếu cần phân biệt với lệch nhãn."
+  },
+  {
+    "ep": "03-miss-L1244-21",
+    "root_cause": "PRC",
+    "evidence": "Cả track có 3 frame, bắt đầu đúng frame 21 ngay sau khoảng đứt, với 83 episode khác trùng khoảng. Số điểm từ 251 ở frame 21 giảm xuống 0 ở frame 22–23. Ưu tiên kiểm đồng bộ frame và chuyển động ego trước khi quy riêng cho SNS."
+  },
+  {
+    "ep": "01-fp-P20118-18",
+    "root_cause": "LBL",
+    "evidence": "Tạm gán LBL vì nghi đoạn đầu track thiếu nhãn. Hai bản đặt tâm dự đoán gần như trùng nhau trong 6 frame FP, hộp có trung vị 138,5 điểm và tâm nhãn gần nhất cách ít nhất 3,9 m. Ngay frame 24, cùng track dự đoán có nhãn cách tâm 0,1 m. Kiểm chuyển động và cụm điểm qua frame 23–24 để xác nhận cùng vật."
+  }
+]
