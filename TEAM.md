@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: N001
+- Mã nhóm dùng cho evalkit và giao diện: N001
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Phạm Duy Thanh | 2A202603343 | Trưởng đánh giá | Chạy `evalkit`, giữ `metrics_repro.md` và `slices.md`; mọi số đều có tử số và mẫu số |
+| Trần Trọng Thái | 2A202604065 | Trưởng phân loại | Giữ `triage.json`; mỗi nguyên nhân gốc có bằng chứng bằng số |
+| Nguyễn Thị Hương Giang | 2A202603233 | Trưởng báo cáo | Giữ `report/team/group_report.md`, `decision.md`, `present.pdf` |
+| Nguyễn Ngọc Đức | 2A202603326 | Trưởng sửa nhãn | Giữ `fixes.csv`; mỗi thao tác sửa có bằng chứng LiDAR ghi kèm |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
